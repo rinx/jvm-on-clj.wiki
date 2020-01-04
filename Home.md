@@ -1,0 +1,4 @@
+- [JVM spec](https://docs.oracle.com/javase/specs/jvms/se11/html/index.html)
+- [The class file format](https://docs.oracle.com/javase/specs/jvms/se11/html/jvms-4.html)
+- [Operand stack](https://docs.oracle.com/javase/specs/jvms/se11/html/jvms-2.html#jvms-2.6.2)
+- [Opcode mnemonics](https://docs.oracle.com/javase/specs/jvms/se11/html/jvms-7.html)
